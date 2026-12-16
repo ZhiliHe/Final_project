@@ -1,0 +1,19 @@
+# Python and OS caches
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# LaTeX build products
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
+report/*.synctex.gz
+report/*.fls
+report/*.fdb_latexmk
+
+# Local upload archive
+report_overleaf.zip
